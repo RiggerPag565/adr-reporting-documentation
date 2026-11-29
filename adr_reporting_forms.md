@@ -3,7 +3,7 @@
 > ⚠️ **SIMULATED CASE FOR TRAINING.** This is not a real report and contains no real patient data. All names, products, protocol numbers, batch numbers, contacts and dates are fictional. The layout is a harmonized training format modelled on CIOMS I, ICH E2A / E2B(R3) and the WHO-UMC/VigiFlow data elements. It is **not** an official FDA Philippines form.
 
 **Case Processor / Author:** Samuel Enrique C. Patoc, VirtualWorks Pharmacovigilance Internship
-**Full narrative:** see [`case-narrative-vwx301-eudka.md`](case-narrative-vwx301-eudka.md)
+**Full narrative:** see [`patient_cases.md`](patient_cases.md)
 
 ---
 
