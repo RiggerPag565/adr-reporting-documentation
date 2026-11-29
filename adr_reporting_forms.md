@@ -45,7 +45,7 @@
 | Resolution | 06-Nov-2026 (biochemical). Discharged 08-Nov-2026. |
 | Time to onset | 14 days after first dose (first dose 20-Oct-2026; onset 03-Nov-2026) |
 | Verbatim term | "Euglycemic diabetic ketoacidosis with nausea, vomiting, abdominal pain and Kussmaul respirations" |
-| **MedDRA coding** | *Version: use the version licensed by your organization* |
+| **MedDRA coding** | *MedDRA v29.1* |
 | Primary event (PT) | Euglycaemic diabetic ketoacidosis. SOC: Metabolism and nutrition disorders. |
 | Associated events (PT) | Dehydration; Acute kidney injury; Gastroenteritis (non-serious, unrelated, precipitant) |
 | Severity | Grade 4, life-threatening (per protocol AE grading scale) |
