@@ -151,14 +151,14 @@ A 47-year-old Filipino woman with T2DM on stable metformin XR, gliclazide MR and
 
 | Element | Entry | Met |
 | :--- | :--- | :--: |
-| 1. Identifiable patient | `A.B.C.`, `PH-MNL-014`, 47 F, 58 kg | ✅ |
-| 2. Identifiable reporter | Dr. M. L. Dela Cruz (PI) | ✅ |
-| 3. Suspect product | VWX-301 25 mg PO OD (unblinded) | ✅ |
-| 4. Adverse event | Euglycaemic diabetic ketoacidosis | ✅ |
-| 5. Seriousness | Life-threatening; hospitalization | ✅ |
-| 6. Causality | Related (investigator and sponsor) | ✅ |
-| 7. Expectedness | Unexpected vs. IB v3.0 RSI | ✅ |
-| 8. Timeline | Initial report on Day 4 of 7 | ✅ |
+| 1. Identifiable patient | `A.B.C.`, `PH-MNL-014`, 47 F, 58 kg | `[x]` |
+| 2. Identifiable reporter | Dr. M. L. Dela Cruz (PI) | `[x]` |
+| 3. Suspect product | VWX-301 25 mg PO OD (unblinded) | `[x]` |
+| 4. Adverse event | Euglycaemic diabetic ketoacidosis | `[x]` |
+| 5. Seriousness | Life-threatening; hospitalization | `[x]` |
+| 6. Causality | Related (investigator and sponsor) | `[x]` |
+| 7. Expectedness | Unexpected vs. IB v3.0 RSI | `[x]` |
+| 8. Timeline | Initial report on Day 4 of 7 | `[x]` |
 
 ## Pending Follow-up Items
 
