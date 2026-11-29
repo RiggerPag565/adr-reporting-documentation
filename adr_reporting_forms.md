@@ -1,4 +1,4 @@
-## ADR / SUSAR Report Form 4: Case 4 (Investigational Vexagliflozin — Clinical Trial)
+## ADR / SUSAR Report Form 4: Case 4 (Investigational VWX-301 — Clinical Trial)
 
 ### 1. Subject / Patient Information *(Confidential)*
 | Field | Entry |
@@ -13,12 +13,12 @@
 | :--- | :--- |
 | **Date Reaction Started** | November 4, 2026 |
 | **Date of Recovery** | November 8, 2026 |
-| **Description of Reaction / Problem** | **Euglycemic Diabetic Ketoacidosis (euDKA)** presenting with severe vomiting, abdominal pain, Kussmaul respirations, high anion gap metabolic acidosis (pH 7.18, $\text{HCO}_3^-$ 11 mEq/L, AG 24 mEq/L), and ketonemia (beta-hydroxybutyrate 5.4 mmol/L) despite near-normal blood glucose (158 mg/dL) on Day 16 of investigational Vexagliflozin 25 mg therapy. |
+| **Description of Reaction / Problem** | **Euglycemic Diabetic Ketoacidosis (euDKA)** presenting with severe vomiting, abdominal pain, Kussmaul respirations, high anion gap metabolic acidosis (pH 7.18, $\text{HCO}_3^-$ 11 mEq/L, AG 24 mEq/L), and ketonemia (beta-hydroxybutyrate 5.4 mmol/L) despite near-normal blood glucose (158 mg/dL) on Day 16 of investigational VWX-301 25 mg therapy. |
 
 ### 3. Suspected Investigational Product
 | Field | Entry |
 | :--- | :--- |
-| **Investigational Drug Name** | **Vexagliflozin 25 mg tablet** *(Unblinded active investigational dual SGLT1/SGLT2 inhibitor; Protocol `VWX-2026-301`)* |
+| **Investigational Drug Name** | **VWX-301 25 mg tablet** *(Unblinded active investigational dual SGLT1/SGLT2 inhibitor; Protocol `VWX-2026-301`)* |
 | **Sponsor / Manufacturer** | BioVanguard Therapeutics |
 | **Batch / Lot No.** | `CT-VX26-09` |
 | **Expiry Date** | `12/2027` |
@@ -31,7 +31,7 @@
 ### 4. Dechallenge, Rechallenge & Expectedness (ICH E2A)
 * **Reaction abated after drug stopped or dose reduced?**  
   `[x]` Yes &nbsp;&nbsp; `[ ]` No &nbsp;&nbsp; `[ ]` Unknown &nbsp;&nbsp; `[ ]` Not Applicable  
-  *(Note: Ketoacidosis resolved within 4 days of stopping Vexagliflozin and administering IV fluid/insulin protocol.)*
+  *(Note: Ketoacidosis resolved within 4 days of stopping VWX-301 and administering IV fluid/insulin protocol.)*
 * **Reaction reappeared after reintroduction (Rechallenge)?**  
   `[ ]` Yes &nbsp;&nbsp; `[ ]` No &nbsp;&nbsp; `[x]` Not Applicable *(Permanently discontinued per clinical trial safety protocol)*
 * **Expectedness per Investigator's Brochure (IB):**  
