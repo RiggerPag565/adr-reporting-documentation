@@ -13,7 +13,7 @@
 | :--- | :--- |
 | Worldwide unique case ID / sponsor control no. | `PH-BIOVAN-VWX301-0007` |
 | Country of occurrence | Philippines (PH) |
-| Report type | ☑ Initial  ☐ Follow-up |
+| Report type | [x] Initial  [] Follow-up |
 | Report source | ☑ Clinical trial  ☑ Health professional  ☐ Spontaneous  ☐ Literature |
 | Protocol / study type | `VWX-2026-301` / Phase III, randomized, double-blind, placebo-controlled |
 | Regulatory classification | **SUSAR**, life-threatening (7-calendar-day expedited report; follow-up within 8 additional days per ICH E2A) |
