@@ -1,3 +1,6 @@
+---
+ **Case Answer: [`adr_reporting_form.md`](adr_reporting_forms.md)**
+
 ## ADR / SUSAR Report Form 4: Case 4 (Investigational VWX-301 — Clinical Trial)
 
 ### 1. Subject / Patient Information *(Confidential)*
