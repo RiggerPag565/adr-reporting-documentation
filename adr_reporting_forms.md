@@ -14,7 +14,7 @@
 | Worldwide unique case ID / sponsor control no. | `PH-BIOVAN-VWX301-0007` |
 | Country of occurrence | Philippines (PH) |
 | Report type | `[x]` Initial  `[ ]` Follow-up |
-| Report source | ☑ Clinical trial  ☑ Health professional  ☐ Spontaneous  ☐ Literature |
+| Report source | `[x]` Clinical trial  `[x]` Health professional  `[ ]` Spontaneous  `[ ]` Literature |
 | Protocol / study type | `VWX-2026-301` / Phase III, randomized, double-blind, placebo-controlled |
 | Regulatory classification | **SUSAR**, life-threatening (7-calendar-day expedited report; follow-up within 8 additional days per ICH E2A) |
 | Event flagged as AESI (protocol)? | Yes (ketoacidosis) |
@@ -31,7 +31,7 @@
 | :--- | :--- |
 | Initials / subject ID | `A.B.C.` / `PH-MNL-014` |
 | Age at onset / age group | 47 years / adult (18–64). Date of birth deliberately omitted. |
-| Sex | ☐ Male  ☑ Female |
+| Sex | `[ ]` Male  `[x]` Female |
 | Weight / height / BMI | 58 kg / 155 cm / 24.1 kg/m² |
 | Pregnancy / lactation | Not pregnant (urine hCG negative at screening and randomization). Not lactating. |
 | Site | Tertiary hospital trial site, Manila, Metro Manila (site no. 014) |
@@ -52,36 +52,36 @@
 
 **Seriousness criteria**
 
-- ☐ Death
-- ☑ **Life-threatening** (pH 7.14, HCO₃⁻ 9 mEq/L, hypotension, GCS 14, ICU care)
-- ☑ **Hospitalization**: 04-Nov to 08-Nov-2026
-- ☐ Persistent or significant disability / incapacity
-- ☐ Congenital anomaly / birth defect
-- ☐ Other medically important condition
+- `[ ]` Death
+- `[x]` **Life-threatening** (pH 7.14, HCO₃⁻ 9 mEq/L, hypotension, GCS 14, ICU care)
+- `[x]` **Hospitalization**: 04-Nov to 08-Nov-2026
+- `[ ]` Persistent or significant disability / incapacity
+- `[ ]` Congenital anomaly / birth defect
+- `[ ]` Other medically important condition
 
 **Treatment of the event**
 - Study drug permanently discontinued, emergency unblinding by the PI
 - PNSS and D5 0.9% NaCl, IV regular insulin infusion (0.1 U/kg/hr), IV KCl, IV ondansetron
 - Metformin and gliclazide held
 
-**Outcome:** ☑ Recovered / resolved  ☐ Recovering  ☐ Not recovered  ☐ Recovered with sequelae  ☐ Fatal  ☐ Unknown
+**Outcome:** `[x]` Recovered / resolved  `[ ]` Recovering  `[ ]` Not recovered  `[ ]` Recovered with sequelae  `[ ]` Fatal  `[ ]` Unknown
 
 ## D. Suspect Investigational Product
 
 | Field | Entry |
 | :--- | :--- |
 | Product | `VWX-301` (investigational dual SGLT1/SGLT2 inhibitor) |
-| Blinding | ☐ Blinded  ☑ **Unblinded** by PI on 04-Nov-2026: active VWX-301 confirmed |
+| Blinding | `[ ]` Blinded  `[x]` **Unblinded** by PI on 04-Nov-2026: active VWX-301 confirmed |
 | Sponsor / protocol | BioVanguard Therapeutics / `VWX-2026-301` |
 | Batch / lot / expiry | `CT-VX26-09` / 12/2027 |
 | Dose / form / route / frequency | 25 mg tablet, oral, once daily before breakfast |
 | Dose on day of onset | 25 mg (last dose 03-Nov-2026, about 07:00) |
 | Indication | Type 2 diabetes mellitus |
 | Therapy dates | Start 20-Oct-2026. Last dose 03-Nov-2026. Duration 15 days (15 doses). |
-| Action taken | ☑ Drug withdrawn (permanently discontinued 04-Nov-2026) |
-| Dechallenge | ☑ **Positive** (resolved after withdrawal; confounded by treatment) |
-| Rechallenge | ☑ Not done / not applicable |
-| Expectedness (IB v3.0) | ☑ **Unexpected** (see below) |
+| Action taken | `[x]` Drug withdrawn (permanently discontinued 04-Nov-2026) |
+| Dechallenge | `[x]` **Positive** (resolved after withdrawal; confounded by treatment) |
+| Rechallenge | `[x]` Not done / not applicable |
+| Expectedness (IB v3.0) | `[x]` **Unexpected** (see below) |
 
 **Expectedness rationale:** The Reference Safety Information in IB v3.0 lists only "blood ketone body increased" (asymptomatic, non-serious). Ketoacidosis appears in the IB only as an important potential class risk, not in the RSI. Per ICH E2A, an event that is more specific or more severe than the listed term is unexpected.
 
@@ -130,7 +130,7 @@ A 47-year-old Filipino woman with T2DM on stable metformin XR, gliclazide MR and
 
 | Field | Entry |
 | :--- | :--- |
-| Name / qualification | Dr. Maria L. Dela Cruz, MD, FPCP, FPSEDM (fictional). Principal Investigator, endocrinologist. ☑ Physician |
+| Name / qualification | Dr. Maria L. Dela Cruz, MD, FPCP, FPSEDM (fictional). Principal Investigator, endocrinologist. `[x]` Physician |
 | Facility | Tertiary hospital trial site, Manila (fictional) |
 | Contact | `pi.site014@example.com` |
 
